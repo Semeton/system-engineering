@@ -1,0 +1,11 @@
+services:
+  linuxlab:
+    build: .
+    container_name: linux-lab
+    ports:
+      - "8080:80"
+    stdin_open: true
+    tty: true
+    stop_signal: SIGTERM
+    stop_grace_period: 10s
+    restart: unless-stopped
